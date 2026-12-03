@@ -15,6 +15,7 @@ I build websites, Greek-speaking AI voice assistants and tools that take repetit
 | Project | What it is | My role |
 |---|---|---|
 | [north-hellas-security.gr](https://north-hellas-security.gr) | Website and online shop for a security company in Serres | Design and development |
+| [Warehouse Manager](https://github.com/Giormall/warehouse-manager) | Desktop + mobile warehouse system: per-serial stock tracking, barcode scanning, PDF quotations, offline phone app | Built it |
 | Reels engine | Python pipeline that renders vertical social videos from parameters; 46 videos shipped | Built it |
 | Alexis | AI voice assistant that talks to in-store customers in Greek and turns them into leads (private) | Built it |
 | [Reserva](https://reserva.gr) | Online booking platform for businesses that work by appointment | Collaborator |
